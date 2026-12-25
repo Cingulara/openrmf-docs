@@ -1,1 +1,0 @@
-docker build -f ./Dockerfile.MongoDB -t mongo:7.0.32-jammy-nonroot .
