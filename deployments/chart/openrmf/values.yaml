@@ -22,7 +22,7 @@ namespace: openrmf
 
 # Installation type
 # Examples: awseks, minikube
-installType: minikube
+installType: awseks
 
 # versions of container to adjust
 # examples: 1.12, 1.13, 1.13.02
