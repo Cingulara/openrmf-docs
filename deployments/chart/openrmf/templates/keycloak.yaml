@@ -76,7 +76,7 @@ spec:
           value: "true"
         - name: KC_METRICS_ENABLED
           value: "true"
-        image: docker.io/cingulara/keycloak-openrmf:26.1.0
+        image: docker.io/cingulara/keycloak-openrmf:26.8.4
         name: openrmf-keycloak
         args: ["start", "--optimized", "--spi-theme-welcome-theme=openrmf"]
         readinessProbe:
@@ -217,7 +217,7 @@ spec:
           value: openrmf-keycloak
         - name: PGDATA
           value: /var/lib/postgresql/data/dbfiles/
-        image: docker.io/postgres:16.2-alpine
+        image: docker.io/postgres:16.16-alpine3.24
         name: openrmf-postgres
         ports:
         - containerPort: 5432

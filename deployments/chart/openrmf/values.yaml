@@ -26,22 +26,22 @@ installType: awseks
 
 # versions of container to adjust
 # examples: 1.12, 1.13, 1.13.02
-auditImage: 1.14.00
-auditmsgImage: 1.14.00
-compliancemsgImage: 1.14.00
-controlImage: 1.14.00
-controlmsgImage: 1.14.00
-readImage: 1.14.00
-scoremsgImage: 1.14.00
-scoringImage: 1.14.00
-templateImage: 1.14.00
-templatemsgImage: 1.14.00
-systemmsgImage: 1.14.00
-webuiImage: 1.14.00
-reportImage: 1.14.00
-reportmsgImage: 1.14.00
-mongoImage: 7.0.26-jammy-nonroot
-natsImage: 2.11.11-alpine3.22
+auditImage: 1.15.00
+auditmsgImage: 1.15.00
+compliancemsgImage: 1.15.00
+controlImage: 1.15.00
+controlmsgImage: 1.15.00
+readImage: 1.15.00
+scoremsgImage: 1.15.00
+scoringImage: 1.15.00
+templateImage: 1.15.00
+templatemsgImage: 1.15.00
+systemmsgImage: 1.15.00
+webuiImage: 1.15.00
+reportImage: 1.15.00
+reportmsgImage: 1.15.00
+mongoImage: 7.0.50-jammy-nonroot
+natsImage: 2.15.4-alpine3.25
 
 # storage class name for PVC
 # examples: standard, gp2, ebs-sc, efs-sc
