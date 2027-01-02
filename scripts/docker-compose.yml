@@ -430,6 +430,7 @@ services:
     restart: on-failure:10
     command:
       - start
+      - --optimized
       - --spi-theme-welcome-theme=openrmf
     ports:
       - "8080"
