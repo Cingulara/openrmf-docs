@@ -11,6 +11,9 @@ docker pull docker.io/cingulara/openrmf-msg-audit:1.15.00
 docker pull docker.io/cingulara/openrmf-msg-reports:1.15.00
 docker pull docker.io/cingulara/openrmf-msg-audit:1.15.00
 docker pull docker.io/cingulara/openrmf-msg-reports:1.15.00
+docker pull docker.io/cingulara/openrmf-msg-template:1.15.00
+docker pull docker.io/cingulara/openrmf-msg-system:1.15.00
+docker pull docker.io/cingulara/openrmf-msg-controls:1.15.00
 docker pull docker.io/cingulara/mongo:7.0.50-jammy-nonroot
 docker pull docker.io/nats:2.15.4-alpine3.25
 docker pull docker.io/natsio/prometheus-nats-exporter:0.20.3
