@@ -3,12 +3,18 @@ The DoD uses their own CA root certificates. We need them in the APIs since the 
 
 ## Create the base image to use in all the APIs
 
+First setup a multi-platform builder if you have not done so like this:
+
 ```
-docker build -t openrmf-base:1.14.03 .
+docker buildx create --name multiarch-builder --driver docker-container --bootstrap --use
+```
 
-docker tag openrmf-base:1.14.03 cingulara/openrmf-base:1.14.03
+Build both platforms to push to a registry like docker.io with `docker buildx build --platform linux/amd64,linux/arm64 -t {{ registry URL}}/openrmf-base:1.15.00 --push .`
 
-docker push docker.io/cingulara/openrmf-base:1.14.03
+For example:
+
+```
+docker buildx build --platform linux/amd64,linux/arm64 --no-cache -t docker.io/cingulara/openrmf-base:1.15.00 --push .
 ```
 
 ## How to get the CRT files from the CER files

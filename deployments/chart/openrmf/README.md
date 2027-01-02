@@ -80,26 +80,22 @@ individual images this is updated. Each one can be set individually just in case
 repos in the https://www.github.com/Cingulara/ area.
 
 ```yaml
-auditImage: 1.0
-auditmsgImage: 1.0
-checklistmsgImage: 1.0
-complianceImage: 1.0
-compliancemsgImage: 1.0
-controlImage: 1.0
-controlmsgImage: 1.0
-readImage: 1.0
-saveImage: 1.0
-scoremsgImage: 1.0
-scoringImage: 1.0
-templateImage: 1.0
-templatemsgImage: 1.0
-uploadImage: 1.0
-systemmsgImage: 1.0
-webuiImage: 1.0
-reportImage: 1.0
-reportmsgImage: 1.0
-mongoImage: 4.0.5
-natsImage: 2.1.2-linux
+auditImage: 1.15.00
+auditmsgImage: 1.15.00
+compliancemsgImage: 1.15.00
+controlImage: 1.15.00
+controlmsgImage: 1.15.00
+readImage: 1.15.00
+scoremsgImage: 1.15.00
+scoringImage: 1.15.00
+templateImage: 1.15.00
+templatemsgImage: 1.15.00
+systemmsgImage: 1.15.00
+webuiImage: 1.15.00
+reportImage: 1.15.00
+reportmsgImage: 1.15.00
+mongoImage: 7.0.50-jammy-nonroot
+natsImage: 2.15.4-alpine3.25
 ```
 
 ## Persistent Volume Storage Class

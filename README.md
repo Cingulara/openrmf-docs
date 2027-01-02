@@ -1,7 +1,7 @@
-# OpenRMF<sup>&reg;</sup> OSS Documentation (v 1.14.01)
+# OpenRMF<sup>&reg;</sup> OSS Documentation (v 1.15)
 OpenRMF<sup>&reg;</sup> OSS is an open source application for managing, viewing, and reporting of your DoD STIG checklists, SCAP Scans and Nessus Patch Scans in one web-based interface using your browser. It also generates a compliance listing of all your checklists across a whole system based on NIST 800-53 for your Risk Management Framework (RMF) documentation and process. This tool helps you manage multiple systems going through the RMF process and allows you to structure your data in a clean interface all in one location for your group or program. 
 
-You can export your checklists as CKL files and your test plan and POAM as MS Excel properly formatted files as well.
+You can export your checklists as CKL or .CKLB files and your test plan and Plan of Action and Milestones (POA&M) as MS Excel properly formatted files as well.
 
 If you need more than the OSS version, check out <a target="_blank" href="https://www.soteriasoft.com/products/openrmf-professional.html">OpenRMF<sup>&reg;</sup> Professional</a>. 
 
@@ -11,7 +11,7 @@ If you need more than the OSS version, check out <a target="_blank" href="https:
 * history and trends
 * deeper level of security on system packages
 * full text searching of all checklist content
-* live POAM
+* live POA&M
 * journal entries on changes
 * bulk editing and locking vulnerabilities and checklists
 * Compliance down to the subcontrol level, overlays, tailoring, compliance statements
@@ -21,9 +21,11 @@ If you need more than the OSS version, check out <a target="_blank" href="https:
 
 ## TL;DR Description
 
-The OpenRMF<sup>&reg;</sup> OSS application is a highly advanced alternative to the [DISA STIG Viewer.jar](https://iase.disa.mil/stigs/Pages/stig-viewing-guidance.aspx) and MS Excel hell we go through used for DoD STIG checklist files, SCAP Scans, Nessus ACAS scans, RMF process information, and the like. It is necessary to capture and report on this information, please _do not_ mistake what I say for not agreeing with securing services. However, the DISA Java tool itself is horribly designed and not conducive to today's environment and use. And it is only part of the story. Their Java tool has been like this for a loooooonnnnnngggg time and I have wanted to make something better (IMO) for almost as long. So this tool here is the start! 
+The OpenRMF<sup>&reg;</sup> OSS application is a highly advanced, team-collaboration, web-based alternative to the [DISA STIG Viewer.jar](https://iase.disa.mil/stigs/Pages/stig-viewing-guidance.aspx) client tool, the STIG Viewer v3 Electron client tool, and MS Excel hell we go through used for DoD STIG checklist files, SCAP Scans, Nessus ACAS scans, RMF process information, and the like. 
 
-It is a way (currently) to view, report on, dive into, manage, and export your STIG checklists no matter which checklist you are referring to. All the .CKL files have a common format and htis reads and displays/manages that in a web front end using .NET Core APIs, MongoDB and NATS messaging. [View the history](https://www.cingulara.com/opensource.html) of this tool on our website. 
+It is necessary to capture and report on this information, please _do not_ mistake what I say for not agreeing with securing services. However, the DISA Java tool itself is horribly designed and not conducive to today's environment and use. And it is only part of the story. Their Java tool has been like this for a loooooonnnnnngggg time and I have wanted to make something better (IMO) for almost as long. So this web-based collaborative tool here is the start! 
+
+It is a way (currently) to view, report on, dive into, manage, and export your STIG checklists no matter which checklist you are referring to. All the .CKL or .CKLB files have a common format and this reads and displays/manages that in a web front end using .NET Core APIs, MongoDB and NATS messaging. [View the history](https://www.cingulara.com/opensource.html) of this tool on our website. 
 
 OpenRMF<sup>&reg;</sup> OSS also is a single pane of glass for your DISA SCAP scans (to generate checklists), Nessus SCAP scans, Nessus patch scans (to track patch management), and compliance reporting for your systems going through the RMF process. We know: the RMF process is manual and all inclusive! This tool helps to automate as much as possible on the managing and reporting of data so you can:
 1. Know your current Risk Profile
@@ -70,13 +72,13 @@ Read more about its genesis <a href="https://www.cingulara.com/opensource.html" 
 - [x] Dashboard showing # of open items per system and # Critical, High, Medium, and Low items from Nessus ACAS Scans
 - [x] Generate a Compliance listing of NIST 800-53 Controls to all checklists within a system 
 - [x] Filter the Compliance Generator for Low/Moderate/High projects as well as PII/Privacy overlay information
-- [x] Save/Upload .CKL files for viewing and safekeeping
+- [x] Save/Upload .CKL or .CKLB files for viewing and safekeeping
 - [x] List and display active systems with checklists, scoring, and auditing information
 - [x] List and display checklists with total open items and quick links to Vulnerabilities by status
 - [x] List and display templated checklists (starting points)
 - [x] Group and list checklists and reports by System (a group of checklists for a single application, system, etc.)
 - [x] Reporting or "scoring" on Open, N/A, "Closed" as well as "not yet reviewed" items in the checklists quickly
-- [x] Exporting the .CKL file for quick loading into the STIG Viewer Java application
+- [x] Exporting the .CKL or .CKLB file for quick loading into the STIG Viewer Java application
 - [x] Exporting checklists to MS Excel in seconds with color coded rows based on status (Open = RED, Not a Finding = GREEN, etc.)
 - [x] Exporting of various charts for download to PNG
 - [x] Filter Vulnerabilities on the Checklist page by status 
@@ -97,7 +99,6 @@ Read more about its genesis <a href="https://www.cingulara.com/opensource.html" 
 - [x] Generate the Test Plan
 - [x] Central logging (ledger) for all CRUD and access usage based on NATS
 - [x] Make the Keycloak setup easier (scripted)
-- [x] Included Jaeger Tracing setup
 - [x] Grafana and Prometheus included setup
 - [x] External API access to certain functions in OpenRMF<sup>&reg;</sup> OSS (ext-api-score)
 - [x] Export Compliance Report to XLSX
@@ -146,3 +147,4 @@ Exporting the checklist to XLSX with color coding
 
 Reports to Run
 ![Image](./img/UI_reports.png?raw=true)
+

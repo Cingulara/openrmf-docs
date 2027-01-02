@@ -10,7 +10,7 @@ Follow these steps to at least have a running application locally.
 
 * on an Internet connection machine, run the "start.sh" from one of the OpenRMF<sup>&reg;</sup> OSS release bundles
 * this will run docker compose and pull all relevant software container images
-* you can use the docker save -o xxxxxxxxxxx filename type of command to save the image to a local file, i.e. `docker save -o cingulara-webui.image cingulara/openrmf-web:1.0` to save the web UI image to a file named cingulara-webui.image
+* you can use the docker save -o xxxxxxxxxxx filename type of command to save the image to a local file, i.e. `docker save -o cingulara-webui.image cingulara/openrmf-web:1.15.00` to save the web UI image to a file named cingulara-webui.image
 * do this for all the openrmf-xxxxx images listed below as well as the Mongo, Prometheus, Grafana, Jaeger, NATS images (if you do not want Jaeger, Prometheus and Grafana, comment them out in the docker-compose file on the new machine)
 * Note, if you are using podman then substitute `podman` for `docker` and `podman-compose` for `docker compose` as well -- see [Minimum Requirements](./minimim-requirements.md) for more information.
 
@@ -25,28 +25,28 @@ Take all the image files from above and put onto a DVD / CD / USB (if allowed) a
 
 ## Application Container Images you will need to have
 For OpenRMF<sup>&reg;</sup> OSS (Please check the scripts/docker-compose.yml for the latest information.):
-* cingulara/openrmf-web:1.14.01
-* cingulara/openrmf-api-scoring:1.14.02
-* cingulara/openrmf-api-template:1.14.04
-* cingulara/openrmf-api-read:1.14.02
-* cingulara/openrmf-api-controls:1.14.02
-* cingulara/openrmf-api-audit:1.14.02
-* cingulara/openrmf-api-report:1.14.02
-* cingulara/openrmf-msg-score:1.14.01
-* cingulara/openrmf-msg-compliance:1.14.01
-* cingulara/openrmf-msg-controls:1.14.01
-* cingulara/openrmf-msg-template:1.14.01
-* cingulara/openrmf-msg-system:1.14.01
-* cingulara/openrmf-msg-audit:1.14.01
-* cingulara/openrmf-msg-report:1.14.01
-* cingulara/mongo:7.0.32-jammy-nonroot
-* nats:2.12.8-alpine3.22
-* natsio/prometheus-nats-exporter:0.19.2
-* cingulara/nats-client-metrics:2.1.3
-* nginx/nginx-prometheus-exporter:1.5.1
-* prom/prometheus:v3.10.0
-* grafana/grafana:11.6.13-ubuntu
-* postgres:16.13-alpine3.23
-* cingulara/keycloak-openrmf:26.5.7
+* cingulara/openrmf-web:1.15.00
+* cingulara/openrmf-api-scoring:1.15.00
+* cingulara/openrmf-api-template:1.15.00
+* cingulara/openrmf-api-read:1.15.00
+* cingulara/openrmf-api-controls:1.15.00
+* cingulara/openrmf-api-audit:1.15.00
+* cingulara/openrmf-api-report:1.15.00
+* cingulara/openrmf-msg-score:1.15.00
+* cingulara/openrmf-msg-compliance:1.15.00
+* cingulara/openrmf-msg-controls:1.15.00
+* cingulara/openrmf-msg-template:1.15.00
+* cingulara/openrmf-msg-system:1.15.00
+* cingulara/openrmf-msg-audit:1.15.00
+* cingulara/openrmf-msg-report:1.15.00
+* cingulara/mongo:7.0.50-jammy-nonroot
+* nats:2.15.4-alpine3.25
+* natsio/prometheus-nats-exporter:0.20.3
+* cingulara/nats-client-metrics:2.2
+* nginx/nginx-prometheus-exporter:1.5.5
+* prom/prometheus:v3.17.0
+* grafana/grafana:12.4.18
+* postgres:16.16-alpine3.24
+* cingulara/keycloak-openrmf:26.8.4
 
 > The `cingulara/xxx` OpenRMF<sup>&reg;</sup> OSS items have the current version. Yours may differ in the container "tag" but not the name. 

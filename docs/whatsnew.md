@@ -8,6 +8,37 @@ nav_order: 2
 
 Please refer to the <a href="https://github.com/Cingulara?tab=projects" target="_blank">OpenRMF Projects listing on GitHub</a> for more information on feature updates and timeline.
 
+## Version 1.15 (Feature and Security Update)
+Version 1.15 has the following added features and fixes:
+* Added the ability for CKLB version 3 checklists to upload and download
+* Allow up to 15 CKL/CKLB/SCAP XML in the Upload feature
+* Multi-architecture images for AMD and ARM Linux implementations
+* Fixed a bug on exporting to XLSX when no updates had happened -- was always reading the updated date to use on export
+* Fixed a bug on bulk delete where the # of checklists in a system package was not correct
+* Updated base images for web, code for CVE fixes
+* Updated 3rd party infrastructure images for CVE fixes
+* Updated to .NET 10 throughout
+* Updated 3rd party NuGet components for CVE fixes
+* Latest DISA Templates as of December 24, 2026
+
+## Version 1.14.01 (Security Update)
+Version 1.14.01 has the following added features and fixes:
+* Updated Keycloak v26.5.7 theme for OpenRMF OSS
+* Updated base images for web, code
+* Updated 3rd party infrastructure images
+* Latest DISA Templates as of April 10, 2026
+
+## Version 1.14 (Security Update)
+Version 1.14 has the following added features and fixes:
+* Updated Keycloak v26.4.4 theme for OpenRMF OSS
+* Updated base images for web, code
+* Updated 3rd party infrastructure images
+* Updated matching SCAP to DISA Checklist Templates on naming conventions
+* Mongo 7 DB compatibility updates
+* Use a comma separated list for JWTAUTHORITY lists for duplicate URLs
+* Updated CCI list from DISA as of September 2025
+* Latest DISA Templates as of November 15, 2025
+
 ## Version 1.13 (Security and Performance Update)
 Version 1.13 has the following added features and fixes:
 * Added the patch vulnerability numbers to the system package dashboard

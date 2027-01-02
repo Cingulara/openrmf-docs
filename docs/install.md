@@ -18,7 +18,7 @@ If you are upgrading from a version 1.8.x or earlier of OpenRMF<sup>&reg;</sup> 
 ## Step 1 - Setup your .env file
 To run OpenRMF<sup>&reg;</sup> OSS you need to edit your `.env` file and replace the `xxx.xxx.xxx.xxx` with your IP address or DNS name of your host machine. Then save and exit. 
 
-> *_DO NOT USE `localhost` or `127.0.0.1` because in containerland, that means "yourself"._*
+> *DO NOT USE `localhost` or `127.0.0.1` because in containerland, that means "yourself".*
 
 ```
 COMPOSE_IGNORE_ORPHANS=True
@@ -29,7 +29,7 @@ JWTCLIENT=openrmf
 ## Step 2 - Setup your .grafana file
 To run OpenRMF<sup>&reg;</sup> OSS you need to edit your `.grafana` file and replace the `xxx.xxx.xxx.xxx` with your IP address or DNS name of your host machine. Then save and exit. 
 
-> *_DO NOT USE `localhost` or `127.0.0.1` because in containerland, that means "yourself"._*
+> *DO NOT USE `localhost` or `127.0.0.1` because in containerland, that means "yourself".*
 
 ```
 GF_SERVER_DOMAIN=xxx.xxx.xxx.xxx
