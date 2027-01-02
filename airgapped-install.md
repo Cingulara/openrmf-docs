@@ -10,7 +10,7 @@ Follow these steps to at least have a running application locally.
 
 * on an Internet connection machine, run the "start.sh" from one of the OpenRMF<sup>&reg;</sup> OSS release bundles
 * this will run docker compose and pull all relevant software container images
-* you can use the docker save -o xxxxxxxxxxx filename type of command to save the image to a local file, i.e. `docker save -o cingulara-webui.image cingulara/openrmf-web:1.0` to save the web UI image to a file named cingulara-webui.image
+* you can use the docker save -o xxxxxxxxxxx filename type of command to save the image to a local file, i.e. `docker save -o cingulara-webui.image cingulara/openrmf-web:1.15.00` to save the web UI image to a file named cingulara-webui.image
 * do this for all the openrmf-xxxxx images listed below as well as the Mongo, Prometheus, Grafana, Jaeger, NATS images (if you do not want Jaeger, Prometheus and Grafana, comment them out in the docker-compose file on the new machine)
 * Note, if you are using podman then substitute `podman` for `docker` and `podman-compose` for `docker compose` as well -- see [Minimum Requirements](./minimim-requirements.md) for more information.
 
