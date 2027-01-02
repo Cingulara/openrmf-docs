@@ -54,7 +54,7 @@ Press enter after that and the script will update roles, client configuration, p
 
 ![Step 4 - finish Keycloak setup](./img/install/step4-keycloakdone.png?raw=true)
 
-## Step 5 - Configure Keycloak 26.1.0
+## Step 5 - Configure Keycloak 26.x
 > Note that now in OpenRMF<sup>&reg;</sup> OSS v1.9 or later, EVERYTHING RUNNING is under a single port and single YML file. 
 
 To connect to Keycloak, now you go to the http://&lt;ip-address-or-dns&gt;:8080/auth/ URL (port 8080 slash auth slash) and the screen below comes up. Click the Administration Console and then log in with the default `admin` login and PWD found in the YML file. 
@@ -103,7 +103,7 @@ For the first setup:
 * click System Package
 * add a System Package
 * on the System Package Dashboard click Upload
-* load up some CKL or SCAP XCCDF .xml files
+* load up some CKL, CKLB or SCAP XCCDF .xml files
 * go back to the System Packages
 * see results
 
